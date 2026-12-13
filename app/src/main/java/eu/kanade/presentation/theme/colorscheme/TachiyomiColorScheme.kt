@@ -17,6 +17,47 @@ import androidx.compose.ui.graphics.Color
 internal object TachiyomiColorScheme : BaseColorScheme() {
 
     override val darkScheme = darkColorScheme(
+    primary = Color(0xFFD4AF37),
+    onPrimary = Color(0xFF1B1500),
+    primaryContainer = Color(0xFF5A4300),
+    onPrimaryContainer = Color(0xFFFFE8A3),
+    inversePrimary = Color(0xFF806000),
+
+    secondary = Color(0xFFB22222),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFF6E1111),
+    onSecondaryContainer = Color(0xFFFFDAD6),
+
+    tertiary = Color(0xFFD4AF37),
+    onTertiary = Color(0xFF1B1500),
+    tertiaryContainer = Color(0xFF5A4300),
+    onTertiaryContainer = Color(0xFFFFE8A3),
+
+    background = Color(0xFF0B0B0B),
+    onBackground = Color(0xFFF5F0E6),
+    surface = Color(0xFF0B0B0B),
+    onSurface = Color(0xFFF5F0E6),
+    surfaceVariant = Color(0xFF1A1712),
+    onSurfaceVariant = Color(0xFFD0C5AA),
+    surfaceTint = Color(0xFFD4AF37),
+
+    inverseSurface = Color(0xFFF5F0E6),
+    inverseOnSurface = Color(0xFF0B0B0B),
+
+    error = Color(0xFFFFB4AB),
+    onError = Color(0xFF690005),
+    errorContainer = Color(0xFF93000A),
+    onErrorContainer = Color(0xFFFFDAD6),
+
+    outline = Color(0xFF88764B),
+    outlineVariant = Color(0xFF49402C),
+
+    surfaceContainerLowest = Color(0xFF080808),
+    surfaceContainerLow = Color(0xFF101010),
+    surfaceContainer = Color(0xFF171717),
+    surfaceContainerHigh = Color(0xFF202020),
+    surfaceContainerHighest = Color(0xFF292929),
+)
         primary = Color(0xFFB0C6FF),
         onPrimary = Color(0xFF002D6E),
         primaryContainer = Color(0xFF00429B),
