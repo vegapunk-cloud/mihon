@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glr_background">#0B0B0B</color>
+    <color name="glr_surface">#171717</color>
+    <color name="glr_gold">#D4AF37</color>
+    <color name="glr_red">#B22222</color>
+    <color name="glr_text">#FFFFFF</color>
+    <color name="glr_text_secondary">#BDBDBD</color>
+</resources>
