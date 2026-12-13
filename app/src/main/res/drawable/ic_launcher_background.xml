@@ -1,20 +1,62 @@
+
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="432"
     android:viewportHeight="432">
-  <group>
-    <clip-path
-        android:pathData="M0,0h432v432h-432z"/>
+
+    <!-- Crossed bones -->
     <path
-        android:pathData="M0,0h432v432h-432z"
-        android:fillColor="#FAFAFA"/>
+        android:pathData="M132,132 L300,300 M300,132 L132,300"
+        android:strokeColor="#F4F0E8"
+        android:strokeWidth="22"
+        android:strokeLineCap="round"/>
+
+    <!-- Skull -->
     <path
-        android:pathData="M322.13,215.5C322.13,272.66 274.64,319 216.07,319C157.49,319 110,272.66 110,215.5C110,158.34 157.49,112 216.07,112C274.64,112 322.13,158.34 322.13,215.5Z"
-        android:fillColor="#F2FAFF"/>
+        android:pathData="M216,165 C168,165 145,198 145,237 C145,269 164,286 181,296 L181,315 L251,315 L251,296 C268,286 287,269 287,237 C287,198 264,165 216,165Z"
+        android:fillColor="#F4F0E8"/>
+
+    <!-- Eyes -->
     <path
-        android:pathData="M216.07,299.59C263.66,299.59 302.24,261.94 302.24,215.5C302.24,169.06 263.66,131.41 216.07,131.41C168.47,131.41 129.89,169.06 129.89,215.5C129.89,261.94 168.47,299.59 216.07,299.59ZM216.07,319C274.64,319 322.13,272.66 322.13,215.5C322.13,158.34 274.64,112 216.07,112C157.49,112 110,158.34 110,215.5C110,272.66 157.49,319 216.07,319Z"
-        android:fillColor="#0058A0"
-        android:fillType="evenOdd"/>
-  </group>
+        android:pathData="M174,231 A17,20 0,1 0,208 231 A17,20 0,1 0,174 231Z"
+        android:fillColor="#101114"/>
+
+    <path
+        android:pathData="M224,231 A17,20 0,1 0,258 231 A17,20 0,1 0,224 231Z"
+        android:fillColor="#101114"/>
+
+    <!-- Nose -->
+    <path
+        android:pathData="M210,258 L216,246 L222,258Z"
+        android:fillColor="#101114"/>
+
+    <!-- Teeth -->
+    <path
+        android:pathData="M183,282 L249,282 M199,282 L199,310 M216,282 L216,313 M233,282 L233,310"
+        android:strokeColor="#101114"
+        android:strokeWidth="5"/>
+
+    <!-- Straw hat brim -->
+    <path
+        android:pathData="M112,174 Q216,145 320,174 Q216,199 112,174Z"
+        android:fillColor="#E5B84B"/>
+
+    <!-- Hat crown -->
+    <path
+        android:pathData="M151,165 L165,105 Q216,82 267,105 L281,165Z"
+        android:fillColor="#E5B84B"/>
+
+    <!-- Red hat band -->
+    <path
+        android:pathData="M158,143 L274,143 L281,165 L151,165Z"
+        android:fillColor="#A92732"/>
+
+    <!-- Gold hat decoration -->
+    <path
+        android:pathData="M165,143 L274,143"
+        android:strokeColor="#F5D47A"
+        android:strokeWidth="4"/>
+
 </vector>
+        
