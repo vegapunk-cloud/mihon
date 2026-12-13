@@ -1,0 +1,29 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="432"
+    android:viewportHeight="432">
+
+    <!-- Straw hat -->
+    <path
+        android:pathData="M112,174 Q216,145 320,174 Q216,199 112,174Z"
+        android:fillColor="#FFFFFF"/>
+
+    <path
+        android:pathData="M151,165 L165,105 Q216,82 267,105 L281,165Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Skull -->
+    <path
+        android:pathData="M216,180 C175,180 151,207 151,243 C151,270 172,290 185,299 L185,318 L247,318 L247,299 C260,290 281,270 281,243 C281,207 257,180 216,180Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Crossbones -->
+    <path
+        android:pathData="M135,135 L297,297 M297,135 L135,297"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="19"
+        android:strokeLineCap="round"/>
+
+</vector>
